@@ -1,0 +1,979 @@
+{
+    "GardenProducts": [
+        {
+            "id": 1,
+            "title": "Round Inline",
+            "image": "./assets/image/products/round-line.webp",
+            "link": "#",
+            "badge": "sales",
+            "short-description": "Efficient drip irrigation system with UV-resistant design for uniform water distribution.",
+            "description": "Round Inline drip irrigation system designed for consistent water distribution with durable and UV-resistant materials.",
+            "features": [
+                {
+                    "heading": "Durable Design",
+                    "description": "Manufactured using high-quality virgin materials, ensuring longevity and resistance to UV radiation."
+                },
+                {
+                    "heading": "Consistent Flow",
+                    "description": "Integrated drippers with precise engineering provide uniform water distribution across the entire field."
+                },
+                {
+                    "heading": "Clog-Resistant",
+                    "description": "Turbulent flow path design minimizes clogging, ensuring reliable performance over time."
+                },
+                {
+                    "heading": "Flexible Spacing",
+                    "description": "Available in multiple emitter spacings (30, 40, 50, 60 cm) to suit various crop types and planting distances."
+                },
+                {
+                    "heading": "Easy Installation",
+                    "description": "Lightweight and flexible lateral allows for quick and hassle-free installation."
+                },
+                {
+                    "heading": "Efficient Irrigation",
+                    "description": "Reduces water wastage, improves crop yield, and lowers labor costs through targeted watering."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Diameter",
+                    "value": "12 mm / 16 mm"
+                },
+                {
+                    "label": "Flow Rate",
+                    "value": "2 & 4 lph (liters per hour)"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "1 bar"
+                },
+                {
+                    "label": "Roll Length",
+                    "value": "400 meters"
+                },
+                {
+                    "label": "Emitter Spacing",
+                    "value": "30 cm, 40 cm, 50 cm, 60 cm"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Online Lateral",
+            "image": "./assets/image/products/online-lateral.webp",
+            "link": "#",
+            "badge": "new",
+            "short-description": "Flexible and durable online lateral for customized irrigation systems.",
+            "description": "High-strength online lateral tubing, compatible with various drippers and fittings for versatile agricultural applications.",
+            "features": [
+                {
+                    "heading": "High Strength & Durability",
+                    "description": "Manufactured using superior quality virgin materials to withstand field conditions and UV exposure."
+                },
+                {
+                    "heading": "Uniform Dimensions",
+                    "description": "Precise diameter and wall thickness ensure compatibility with standard online drippers and fittings."
+                },
+                {
+                    "heading": "Flexibility & Handling",
+                    "description": "Soft and flexible tubing makes for easy installation, coiling, and uncoiling in the field."
+                },
+                {
+                    "heading": "Leak-Proof Performance",
+                    "description": "Excellent strength at joints and connections ensures minimal leakage."
+                },
+                {
+                    "heading": "Cost-Effective Irrigation",
+                    "description": "Designed for long-term use, reducing maintenance costs and enhancing irrigation efficiency."
+                },
+                {
+                    "heading": "Versatile Use",
+                    "description": "Suitable for orchards, row crops, and greenhouse irrigation with inline or button-type emitters."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Online Lateral"
+                },
+                {
+                    "label": "Available Diameters",
+                    "value": "12 mm / 16 mm"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "Up to 2 bar"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-resistant polyethylene"
+                },
+                {
+                    "label": "Roll Length",
+                    "value": "Typically 300 meters"
+                },
+                {
+                    "label": "Emitter Compatibility",
+                    "value": "Online drippers, micro sprinklers"
+                },
+                {
+                    "label": "Installation",
+                    "value": "Surface or subsurface"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Online Drippers – 4 & 8 LPH",
+            "image": "./assets/image/products/online-drippers.webp",
+            "link": "#",
+            "badge": "popular",
+            "short-description": "Accurate and efficient drippers for targeted irrigation applications.",
+            "description": "High-quality online drippers with anti-clog design, available in 4 LPH and 8 LPH models for orchards, vineyards, and gardens.",
+            "features": [
+                {
+                    "heading": "Accurate Discharge Rates",
+                    "description": "Available in 4 LPH and 8 LPH models, delivering precise irrigation directly to the root zone."
+                },
+                {
+                    "heading": "Pressure Compensation (Optional)",
+                    "description": "Ensures uniform flow across varying pressures and field elevations."
+                },
+                {
+                    "heading": "Anti-Clog Design",
+                    "description": "Built-in self-cleaning mechanism and wide flow path reduce clogging and maintenance."
+                },
+                {
+                    "heading": "Durable Material",
+                    "description": "Made from high-grade, UV-stabilized plastic to withstand harsh weather and sunlight."
+                },
+                {
+                    "heading": "Easy Installation",
+                    "description": "Barbed inlet easily fits onto laterals or can be used with microtubes for extended reach."
+                },
+                {
+                    "heading": "Water Efficient",
+                    "description": "Helps minimize water waste by delivering the exact amount needed for each plant."
+                },
+                {
+                    "heading": "Color-Coded",
+                    "description": "Different colors for 4 LPH and 8 LPH for quick identification in the field."
+                },
+                {
+                    "heading": "Versatile Application",
+                    "description": "Suitable for orchards, nurseries, vineyards, potted plants, and landscape gardens."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Online Dripper"
+                },
+                {
+                    "label": "Flow Rates",
+                    "value": "4 LPH / 8 LPH"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "1 – 2.5 bar"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-resistant engineering plastic"
+                },
+                {
+                    "label": "Installation",
+                    "value": "On lateral pipe or with microtube"
+                },
+                {
+                    "label": "Inlet Type",
+                    "value": "Non-PC"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Flat Inline Lateral",
+            "image": "./assets/image/products/Flat-Inline-Lateral.webp",
+            "link": "#",
+            "badge": "featured",
+            "short-description": "Flat inline lateral with built-in drippers for uniform and efficient irrigation.",
+            "description": "Designed with integrated flat drippers and a UV-resistant polyethylene body, the Flat Inline Lateral offers advanced clog resistance and flexible emitter spacing for various crops.",
+            "features": [
+                {
+                    "heading": "Integrated Flat Drippers",
+                    "description": "Built-in drippers are seamlessly fused into the pipe during manufacturing, ensuring consistent performance."
+                },
+                {
+                    "heading": "High Uniformity",
+                    "description": "Delivers uniform flow across the length of the lateral, improving crop yield and water efficiency."
+                },
+                {
+                    "heading": "Advanced Clog Resistance",
+                    "description": "Special turbulent flow path minimizes clogging and sediment buildup."
+                },
+                {
+                    "heading": "Durable & UV-Resistant",
+                    "description": "Made from high-quality, UV-stabilized polyethylene for long life under sunlight and field conditions."
+                },
+                {
+                    "heading": "Flexible Spacing Options",
+                    "description": "Available in multiple emitter spacings (20, 30, 40, 50 cm) for a wide range of crops and layouts."
+                },
+                {
+                    "heading": "Easy to Install & Handle",
+                    "description": "Lightweight and flexible design makes coiling, unrolling, and laying simple for farmers."
+                },
+                {
+                    "heading": "Cost-Effective Solution",
+                    "description": "Ideal for row crops and open-field farming, balancing performance and affordability."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Flat Inline Lateral"
+                },
+                {
+                    "label": "Available Diameters",
+                    "value": "12 mm / 16 mm"
+                },
+                {
+                    "label": "Flow Rates",
+                    "value": "2 or 4 LPH (as per emitter)"
+                },
+                {
+                    "label": "Emitter Spacing",
+                    "value": "20, 30, 40, 50 cm (custom options available)"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "0.6 – 1.2 bar"
+                },
+                {
+                    "label": "Wall Thickness",
+                    "value": "Varies by diameter (Class 2 rating)"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-resistant polyethylene"
+                },
+                {
+                    "label": "Roll Length",
+                    "value": "Typically 400 & 500 meters"
+                },
+                {
+                    "label": "Filtration Requirement",
+                    "value": "Minimum 120 mesh"
+                },
+                {
+                    "label": "Application",
+                    "value": "Row crops, vegetables, sugarcane, cotton"
+                },
+                {
+                    "label": "Installation",
+                    "value": "Surface or subsurface"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Screen Filter",
+            "image": "./assets/image/products/Screen-filter.webp",
+            "link": "#",
+            "badge": "new",
+            "short-description": "Robust screen filter for primary filtration in irrigation systems.",
+            "description": "High-strength screen filter with UV-stabilized plastic or metal body for effective removal of suspended particles and easy maintenance.",
+            "features": [
+                {
+                    "heading": "Effective Filtration",
+                    "description": "Provides primary filtration to remove sand, silt, and other suspended particles, protecting emitters and laterals."
+                },
+                {
+                    "heading": "Robust Construction",
+                    "description": "Made from high-strength, UV-stabilized plastic or powder-coated metal for durability in outdoor conditions."
+                },
+                {
+                    "heading": "Reusable Screen Element",
+                    "description": "Corrosion-resistant stainless steel or nylon mesh screen allows for easy cleaning and reuse."
+                },
+                {
+                    "heading": "User-Friendly Design",
+                    "description": "Quick-lock or threaded housing for easy opening, inspection, and maintenance."
+                },
+                {
+                    "heading": "Versatile Compatibility",
+                    "description": "Suitable for use in drip, sprinkler, and micro-irrigation systems."
+                },
+                {
+                    "heading": "Compact & Lightweight",
+                    "description": "Space-saving design makes it easy to install even in compact pump houses or field installations."
+                },
+                {
+                    "heading": "Cost-Effective Protection",
+                    "description": "Prevents clogging of downstream components, reducing system downtime and maintenance costs."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Screen Filter"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-stabilized plastic / Powder-coated metal"
+                },
+                {
+                    "label": "Filter Element",
+                    "value": "Nylon Mesh"
+                },
+                {
+                    "label": "Filtration Rating",
+                    "value": "120 mesh (standard) / other ratings available"
+                },
+                {
+                    "label": "Inlet/Outlet Sizes",
+                    "value": "1.5\", 2\", 2.5\", 3\""
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "Up to 6 bar (varies by model)"
+                },
+                {
+                    "label": "Flow Capacity",
+                    "value": "20 m³/hr to 30+ m³/hr (depending on size)"
+                },
+                {
+                    "label": "Cleaning Method",
+                    "value": "Manual"
+                },
+                {
+                    "label": "Installation Position",
+                    "value": "Vertical"
+                },
+                {
+                    "label": "Application",
+                    "value": "Drip, sprinkler, greenhouse, landscape, agriculture"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Ventury",
+            "image": "./assets/image/products/ventury.webp",
+            "link": "#",
+            "badge": "bestseller",
+            "short-description": "Energy-free Ventury manifold for fertilizer and chemical injection.",
+            "description": "Efficient Ventury manifold system for fertilizer and chemical dosing, featuring pressure differential-based suction and durable UV-stabilized material.",
+            "features": [
+                {
+                    "heading": "Efficient Fertilizer Injection",
+                    "description": "Utilizes suction created by water flow to inject fertilizers or chemicals directly into the irrigation line."
+                },
+                {
+                    "heading": "Energy-Free Operation",
+                    "description": "Operates without electricity or fuel—runs on pressure differential from the irrigation system."
+                },
+                {
+                    "heading": "Durable Build",
+                    "description": "Made from corrosion-resistant, UV-stabilized engineering plastic for long-term outdoor use."
+                },
+                {
+                    "heading": "Simple Installation & Use",
+                    "description": "Compact, pre-assembled manifold design allows for plug-and-play installation."
+                },
+                {
+                    "heading": "Uniform Distribution",
+                    "description": "Ensures even mixing and distribution of nutrients across the entire field."
+                },
+                {
+                    "heading": "Low Maintenance",
+                    "description": "Fewer moving parts result in reduced maintenance needs and long service life."
+                },
+                {
+                    "heading": "Customizable Design",
+                    "description": "Available in various sizes and configurations to suit different flow capacities and pressure ranges."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Venturi Manifold"
+                },
+                {
+                    "label": "Operation Method",
+                    "value": "Pressure differential-based suction"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-stabilized plastic / corrosion-resistant polymer"
+                },
+                {
+                    "label": "Inlet/Outlet Sizes",
+                    "value": "¾\", 1\", 1.5\", 2\" (Threaded/BSP)"
+                },
+                {
+                    "label": "Suction Capacity",
+                    "value": "50 to 600 liters/hour (model dependent)"
+                },
+                {
+                    "label": "Working Pressure Range",
+                    "value": "1.5 – 6 bar"
+                },
+                {
+                    "label": "Installation",
+                    "value": "In-line with bypass manifold or directly in-line"
+                },
+                {
+                    "label": "Applications",
+                    "value": "Fertilizer injection, chemical dosing, acid dosing"
+                },
+                {
+                    "label": "Accessories (Optional)",
+                    "value": "NRV, valves, filters, flow regulators"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "title": "Air Valve",
+            "image": "./assets/image/products/air-release-valve.webp",
+            "link": "#",
+            "badge": "new",
+            "short-description": "Compact air valve for air release and vacuum protection in irrigation systems.",
+            "description": "High-performance air valve designed to release trapped air and prevent vacuum damage, ensuring smooth operation in drip, sprinkler, and pipeline systems.",
+            "features": [
+                {
+                    "heading": "Air Release & Vacuum Protection",
+                    "description": "Quickly releases trapped air during system pressurization and admits air during drainage to prevent vacuum damage."
+                },
+                {
+                    "heading": "Prevents Pipe Damage",
+                    "description": "Eliminates air pockets that can cause flow blockages, water hammer, or pipe bursts."
+                },
+                {
+                    "heading": "Continuous Air Venting",
+                    "description": "Allows small amounts of air to escape even while the system operates under pressure."
+                },
+                {
+                    "heading": "Durable Construction",
+                    "description": "Made from UV-stabilized plastic or corrosion-resistant metal for long-term use in field conditions."
+                },
+                {
+                    "heading": "Low Maintenance",
+                    "description": "Simple mechanical design reduces wear and makes maintenance infrequent."
+                },
+                {
+                    "heading": "Wide Application",
+                    "description": "Ideal for drip, sprinkler, and pipeline systems in agriculture and landscape irrigation."
+                },
+                {
+                    "heading": "Easy Installation",
+                    "description": "Compact and lightweight design fits easily into system layouts; available in threaded or flanged models."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Air Valve (Kinetic / Combination Type)"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-stabilized plastic / Reinforced nylon / Brass"
+                },
+                {
+                    "label": "Inlet Sizes",
+                    "value": "1\""
+                },
+                {
+                    "label": "Working Pressure Range",
+                    "value": "0.2 – 10 bar (varies by model)"
+                },
+                {
+                    "label": "Operating Temperature",
+                    "value": "Up to 60°C"
+                },
+                {
+                    "label": "Air Release Function",
+                    "value": "Releases trapped air during pressurization"
+                },
+                {
+                    "label": "Vacuum Break Function",
+                    "value": "Admits air during system shutdown/drainage"
+                },
+                {
+                    "label": "Installation Position",
+                    "value": "Vertical (at high points or pipe ends)"
+                },
+                {
+                    "label": "Application",
+                    "value": "Drip, sprinkler, mainline, submain, and filters"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "title": "Hydrocyclone Filter",
+            "image": "./assets/image/products/Hydrocyclone-Filter.webp",
+            "link": "#",
+            "badge": "featured",
+            "short-description": "Centrifugal sand separator for irrigation water filtration.",
+            "description": "Durable hydrocyclone filter that uses centrifugal force to separate sand and heavy particles from water, protecting irrigation components from clogging.",
+            "features": [
+                {
+                    "heading": "Efficient Sand Separation",
+                    "description": "Uses centrifugal force to separate sand, silt, and heavier particles from irrigation water."
+                },
+                {
+                    "heading": "No Moving Parts",
+                    "description": "Simple, maintenance-friendly design with no mechanical wear or moving parts."
+                },
+                {
+                    "heading": "High Durability",
+                    "description": "Constructed from heavy-duty mild steel or high-grade polymer with anti-corrosive coating."
+                },
+                {
+                    "heading": "Easy to Maintain",
+                    "description": "Flush-out valve at the bottom for easy removal of collected sediments."
+                },
+                {
+                    "heading": "Pressure Tolerant",
+                    "description": "Operates under varying water pressures; ideal for open and pressurized systems."
+                },
+                {
+                    "heading": "Protects Equipment",
+                    "description": "Prevents clogging and wear in drippers, sprinklers, and filters."
+                },
+                {
+                    "heading": "Versatile Use",
+                    "description": "Suitable for borewell water, canal water, and other sediment-rich sources."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Hydrocyclone Filter"
+                },
+                {
+                    "label": "Body Material",
+                    "value": "Mild steel with epoxy coating / Engineering plastic"
+                },
+                {
+                    "label": "Available Sizes",
+                    "value": "2\", 2.5\", 3\" (BSP / NPT / Flanged)"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "2 – 8 bar"
+                },
+                {
+                    "label": "Flow Rate Capacity",
+                    "value": "5 to 50 m³/hr (depending on model)"
+                },
+                {
+                    "label": "Separation Efficiency",
+                    "value": ">90% for particles >75 microns"
+                },
+                {
+                    "label": "Discharge Valve",
+                    "value": "Manual"
+                },
+                {
+                    "label": "Installation Position",
+                    "value": "Vertical"
+                },
+                {
+                    "label": "Application",
+                    "value": "Drip, sprinkler, industrial, and landscape systems"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "title": "Sand Filter",
+            "image": "./assets/image/products/Sand-Filter.webp",
+            "link": "#",
+            "badge": "bestseller",
+            "short-description": "High-efficiency sand filter for agricultural and industrial water treatment.",
+            "description": "Robust sand filter with graded media for effective removal of suspended solids and organic matter from irrigation water.",
+            "features": [
+                {
+                    "heading": "High Filtration Efficiency",
+                    "description": "Removes suspended solids, algae, and organic matter from water using graded sand media."
+                },
+                {
+                    "heading": "Protects Downstream Equipment",
+                    "description": "Prevents clogging in drippers, sprinklers, and pipelines."
+                },
+                {
+                    "heading": "Backwash Mechanism",
+                    "description": "Easy-to-operate system restores filter efficiency without dismantling."
+                },
+                {
+                    "heading": "Durable Construction",
+                    "description": "Made from mild steel or reinforced polymer with corrosion-resistant coating."
+                },
+                {
+                    "heading": "Uniform Water Flow",
+                    "description": "Even distribution through the sand bed with minimal pressure loss."
+                },
+                {
+                    "heading": "Suitable for Various Sources",
+                    "description": "Ideal for borewell, canal, river, and reservoir water with high turbidity."
+                },
+                {
+                    "heading": "Versatile Application",
+                    "description": "Can be used in agriculture, horticulture, landscape irrigation, and industrial pre-filtration."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Sand Filter"
+                },
+                {
+                    "label": "Body Material",
+                    "value": "Epoxy-coated mild steel / FRP / reinforced plastic"
+                },
+                {
+                    "label": "Filter Media",
+                    "value": "Graded quartz sand or silica sand"
+                },
+                {
+                    "label": "Available Sizes",
+                    "value": "2\", 2.5\", 3\", 4\" (BSP / Flanged)"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "1.5 – 6 bar"
+                },
+                {
+                    "label": "Flow Rate",
+                    "value": "5 – 50 m³/hr (depending on model)"
+                },
+                {
+                    "label": "Filtration Efficiency",
+                    "value": "Removes particles >100 microns"
+                },
+                {
+                    "label": "Backwash System",
+                    "value": "Manual / semi-automatic"
+                },
+                {
+                    "label": "Installation",
+                    "value": "Vertical, before screen/disc filters"
+                },
+                {
+                    "label": "Application",
+                    "value": "Drip, sprinkler, greenhouse, industrial"
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "title": "Disc Filter",
+            "image": "./assets/image/products/disc-filter.webp",
+            "link": "#",
+            "badge": "featured",
+            "short-description": "Compact disc filter with superior filtration performance for irrigation.",
+            "description": "Reusable disc filter with grooved plastic discs for deep filtration, resistant to clogging from algae, silt, and organic matter.",
+            "features": [
+                {
+                    "heading": "Superior Filtration Performance",
+                    "description": "Stack of grooved plastic discs captures organic and inorganic impurities."
+                },
+                {
+                    "heading": "Efficient Clogging Control",
+                    "description": "Resists clogging better than mesh filters, especially with algae and organic matter."
+                },
+                {
+                    "heading": "Reusable & Easy to Clean",
+                    "description": "Discs can be disassembled, cleaned, and reused multiple times."
+                },
+                {
+                    "heading": "Durable & UV-Resistant",
+                    "description": "Made from high-strength engineering plastic for long life."
+                },
+                {
+                    "heading": "Modular Design",
+                    "description": "Allows flexibility in flow rate and filtration area."
+                },
+                {
+                    "heading": "Quick Backflushing",
+                    "description": "Manual backwash options for minimal downtime."
+                },
+                {
+                    "heading": "Compact & Lightweight",
+                    "description": "Easy to install; ideal for small to large-scale irrigation."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Disc Filter"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-resistant reinforced plastic"
+                },
+                {
+                    "label": "Filter Element",
+                    "value": "Stacked plastic discs with grooved surfaces"
+                },
+                {
+                    "label": "Filtration Rating",
+                    "value": "120 mesh (130 microns) standard (others available)"
+                },
+                {
+                    "label": "Inlet/Outlet Sizes",
+                    "value": "2\", 2.5\", 3\" BSP/NPT or flanged"
+                },
+                {
+                    "label": "Working Pressure",
+                    "value": "1.5 – 8 bar"
+                },
+                {
+                    "label": "Flow Rate",
+                    "value": "30 – 60 m³/hr (model dependent)"
+                },
+                {
+                    "label": "Cleaning Method",
+                    "value": "Manual"
+                },
+                {
+                    "label": "Installation Position",
+                    "value": "Vertical"
+                },
+                {
+                    "label": "Application",
+                    "value": "Drip, sprinkler, greenhouse"
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "title": "PVC Ball Valve with Union",
+            "image": "./assets/image/products/pvc-ball-valve-with-union.webp",
+            "link": "#",
+            "badge": "new",
+            "short-description": "Heavy-duty PVC ball valve for reliable shutoff in irrigation and plumbing systems.",
+            "description": "Durable double union PVC ball valve with full bore design for unrestricted flow and easy maintenance in agricultural and industrial applications.",
+            "features": [
+                {
+                    "heading": "Full Bore Design",
+                    "description": "Offers minimal pressure drop and unrestricted flow, ideal for irrigation and water transfer systems."
+                },
+                {
+                    "heading": "Durable PVC Construction",
+                    "description": "Made from UV-resistant, corrosion-proof PVC suitable for outdoor and chemical use."
+                },
+                {
+                    "heading": "Double Union Ends",
+                    "description": "Allows easy installation and removal for maintenance without disturbing the pipeline."
+                },
+                {
+                    "heading": "Leak-Proof Operation",
+                    "description": "Precision-moulded ball and seats ensure tight shutoff and long-term leak resistance."
+                },
+                {
+                    "heading": "Chemical & Rust Resistant",
+                    "description": "Suitable for water, fertilizers, and mild chemicals."
+                },
+                {
+                    "heading": "Smooth Operation",
+                    "description": "Easy quarter-turn handle for fast ON/OFF control even under pressure."
+                },
+                {
+                    "heading": "Lightweight & Compact",
+                    "description": "Easy to handle and install even in tight spaces or vertical lines."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "PVC Ball Valve with Union"
+                },
+                {
+                    "label": "Material",
+                    "value": "PVC (Polyvinyl Chloride), UV-resistant"
+                },
+                {
+                    "label": "End Connection",
+                    "value": "Double union (socket/threaded options available)"
+                },
+                {
+                    "label": "Sizes Available",
+                    "value": "2\", 2.5\", 3\""
+                },
+                {
+                    "label": "Working Pressure",
+                    "value": "Up to 10 bar (varies by size and model)"
+                },
+                {
+                    "label": "Temperature Range",
+                    "value": "0°C to 60°C"
+                },
+                {
+                    "label": "Operation",
+                    "value": "Quarter-turn manual handle"
+                },
+                {
+                    "label": "Applications",
+                    "value": "Drip/sprinkler irrigation, water supply, plumbing, fertilizer dosing"
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "title": "Poly Fittings",
+            "image": "./assets/image/products/Poly-Fittings.webp",
+            "link": "#",
+            "badge": "bestseller",
+            "short-description": "Versatile polyethylene fittings for secure HDPE & LDPE pipe connections.",
+            "description": "High-quality UV-resistant polyethylene fittings designed for strong, leak-proof connections in drip and sprinkler irrigation systems.",
+            "features": [
+                {
+                    "heading": "High Strength & Flexibility",
+                    "description": "Top-grade PE ensures high tensile strength and flexibility for long-lasting use."
+                },
+                {
+                    "heading": "UV & Corrosion Resistant",
+                    "description": "Resistant to sunlight, weather, chemicals, and corrosion."
+                },
+                {
+                    "heading": "Leak-Proof Connections",
+                    "description": "Precision-molded threads and locking mechanisms provide secure, tight joints."
+                },
+                {
+                    "heading": "Wide Compatibility",
+                    "description": "Fits HDPE, LDPE, and LLDPE pipes for drip and sprinkler irrigation."
+                },
+                {
+                    "heading": "Easy Installation",
+                    "description": "Lightweight and simple to install without specialized tools or sealants."
+                },
+                {
+                    "heading": "Variety of Types",
+                    "description": "Available in elbows, tees, couplers, end caps, valves, and take-offs."
+                },
+                {
+                    "heading": "Cost-Effective",
+                    "description": "Durable with low maintenance requirements, reducing long-term costs."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Polyethylene (Poly) Fittings"
+                },
+                {
+                    "label": "Material",
+                    "value": "High-quality PE (Polyethylene), UV-stabilized"
+                },
+                {
+                    "label": "Sizes Available",
+                    "value": "16 mm"
+                },
+                {
+                    "label": "Types",
+                    "value": "Elbow, Tee, Coupler, End Cap, Lateral Take-Off, Joiner, Valve and Grommet"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "Up to 4 bar (depending on fitting type and size)"
+                },
+                {
+                    "label": "Temperature Resistance",
+                    "value": "-10°C to 60°C"
+                },
+                {
+                    "label": "Connection Type",
+                    "value": "Push-fit"
+                },
+                {
+                    "label": "Applications",
+                    "value": "Drip irrigation, mini sprinklers"
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "title": "Throttle Valve with Bypass Assembly ",
+            "image": "./assets/image/products/throttle-valve-with-bypass-assembly.webp",
+            "link": "#",
+            "badge": "bestseller",
+            "short-description": "Versatile polyethylene fittings for secure HDPE & LDPE pipe connections.",
+            "description": "High-quality UV-resistant polyethylene fittings designed for strong, leak-proof connections in drip and sprinkler irrigation systems.",
+            "features": [
+                {
+                    "heading": "Flow & Pressure Regulation:",
+                    "description": "Allows precise control of water flow and pressure to match the requirements of the irrigation system."
+                },
+                {
+                    "heading": "Bypass Functionality:",
+                    "description": "Redirects excess water back to the source or another section of the system, protecting pipelines and components."
+                },
+                {
+                    "heading": "Durable Construction:",
+                    "description": "Made from UV-stabilized engineering plastic or corrosion-resistant metal for long service life in harsh environments."
+                },
+                {
+                    "heading": "Smooth Operation:",
+                    "description": "Ergonomically designed handle or wheel ensures easy adjustment during operation."
+                },
+                {
+                    "heading": "Protects Downstream Equipment:",
+                    "description": "Prevents over-pressurization and water hammer, extending the life of filters, drippers, and sprinklers."
+                },
+                {
+                    "heading": "Versatile Use:",
+                    "description": "Suitable for mainlines, submains, and pump outlets in both drip and sprinkler systems."
+                },
+                {
+                    "heading": "Easy Maintenance:",
+                    "description": "Simple assembly and disassembly for cleaning or repairs without specialized tools."
+                }
+            ],
+            "technicalSpecifications": [
+                {
+                    "label": "Product Type",
+                    "value": "Throttle Valve with Bypass Assembly"
+                },
+                {
+                    "label": "Material",
+                    "value": "UV-stabilized polypropylene / engineering plastic / metal"
+                },
+                {
+                    "label": "Sizes Available",
+                    "value": "2\", 2.5\", 3\" (threaded)"
+                },
+                {
+                    "label": "Operating Pressure",
+                    "value": "1 – 10 bar (varies by model)"
+                },
+                {
+                    "label": "Temperature Range",
+                    "value": "0°C to 60°C"
+                },
+                {
+                    "label": "Operation",
+                    "value": "Manual adjustable throttle with bypass outlet"
+                },
+                {
+                    "label": "Bypass Connection",
+                    "value": "Threaded"
+                },
+                {
+                    "label": "Applications",
+                    "value": "Drip irrigation, sprinkler irrigation, fertigation systems"
+                },
+                {
+                    "label": "Installation Position",
+                    "value": "Inline, near pumps or filtration units"
+                }
+            ]
+        }
+    ],
+    "DripAccessories": [],
+    "IrrigationEquipment": []
+}

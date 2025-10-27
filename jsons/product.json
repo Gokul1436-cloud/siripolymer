@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Round Inline",
+        "image": "./assets/image/products/round-line.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 2,
+        "title": "Online Lateral",
+        "image": "./assets/image/products/online-lateral.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 3,
+        "title": "Online Drippers – 4 & 8 LPH",
+        "image": "./assets/image/products/online-drippers.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 4,
+        "title": "Flat Inline Lateral",
+        "image": "./assets/image/products/Flat-Inline-Lateral.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 5,
+        "title": "Screen Filter",
+        "image": "./assets/image/products/Screen-filter.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 6,
+        "title": "Ventury",
+        "image": "./assets/image/products/ventury.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 7,
+        "title": "Air Valve",
+        "image": "./assets/image/products/air-release-valve.webp",
+        "link": "contact.php"
+    },
+    {
+        "id": 8,
+        "title": "Disc Filter",
+        "image": "./assets/image/products/disc-filter.webp",
+        "link": "contact.php"
+    }
+]
